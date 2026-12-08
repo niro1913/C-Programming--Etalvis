@@ -1,0 +1,51 @@
+
+import numpy as np
+
+arr = np.array([10, 20, 30, 40, 50, 60, 70, 80, 90, 100])
+
+print("Array:", arr)
+print("Sum:", np.sum(arr))
+print("Mean:", np.mean(arr))
+print("Maximum:", np.max(arr))
+print("Minimum:", np.min(arr))
+
+
+
+import numpy as np
+
+arr = np.arange(1, 21)
+
+even = arr[arr % 2 == 0]
+
+print("Original Array:", arr)
+print("Even Numbers:", even)
+
+
+
+
+import numpy as np
+
+a = np.array([10, 20, 30])
+b = np.array([2, 4, 5])
+
+print("Addition:", a + b)
+print("Subtraction:", a - b)
+print("Multiplication:", a * b)
+print("Division:", a / b)
+
+
+
+import numpy as np
+
+matrix = np.array([[1, 2, 3],
+                   [4, 5, 6],
+                   [7, 8, 9]])
+
+print("Original Matrix:")
+print(matrix)
+
+print("Shape:", matrix.shape)
+print("Dimensions:", matrix.ndim)
+
+print("Transpose:")
+print(matrix.T)
